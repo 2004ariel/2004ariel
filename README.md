@@ -75,5 +75,5 @@ Sistema web completo de imobiliária, com vitrine pública, área do cliente e p
 ## 📊 Atividade
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=2004ariel&hide_border=true&background=00000000&ring=0fb5a8&fire=0fb5a8&currStreakLabel=0fb5a8&locale=pt_BR" alt="Sequência de contribuições">
+  <img src="https://streak-stats.demolab.com?user=2004ariel&hide_border=true&background=00000000&ring=0fb5a8&fire=0fb5a8&currStreakLabel=0fb5a8&currStreakNum=0fb5a8&sideNums=0fb5a8&sideLabels=8b949e&dates=8b949e&stroke=8b949e&locale=pt_BR" alt="Sequência de contribuições">
 </p>
