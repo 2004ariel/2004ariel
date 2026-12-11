@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Ariel Dornelles: assistente de IA e automação" width="100%">
+  <img src="assets/header.svg" alt="Ariel Dornelles: assistente de IA e automação" width="100%">
 </p>
 
 <p align="center">
