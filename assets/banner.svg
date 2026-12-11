@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Ariel Dornelles">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0fb5a8"/>
+      <stop offset="1" stop-color="#0b8f85"/>
+    </linearGradient>
+    <radialGradient id="luz" cx="0.85" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="300" rx="24" fill="url(#g)"/>
+  <rect width="1280" height="300" rx="24" fill="url(#luz)"/>
+  <!-- rede de nós ao fundo (automação / IA) -->
+  <g stroke="#ffffff" stroke-width="2" opacity="0.14" fill="none">
+    <path d="M930 80 1030 140 1140 90 1200 180 1080 230 960 200z M1030 140 1080 230 M1030 140 1200 180"/>
+  </g>
+  <g fill="#ffffff" opacity="0.20">
+    <circle cx="930" cy="80" r="9"/><circle cx="1030" cy="140" r="12"/><circle cx="1140" cy="90" r="8"/>
+    <circle cx="1200" cy="180" r="10"/><circle cx="1080" cy="230" r="9"/><circle cx="960" cy="200" r="7"/>
+  </g>
+  <!-- monograma -->
+  <g transform="translate(96 86)">
+    <rect width="128" height="128" rx="34" fill="#ffffff"/>
+    <text x="64" y="84" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#0fb5a8" letter-spacing="-2">AD</text>
+  </g>
+  <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" fill="#ffffff">
+    <text x="262" y="118" font-size="22" font-weight="600" letter-spacing="4" opacity="0.85">OLÁ, EU SOU</text>
+    <text x="258" y="184" font-size="72" font-weight="800" letter-spacing="-2">Ariel Dornelles</text>
+    <text x="262" y="226" font-size="24" opacity="0.92">Assistente de IA e Automação · Kepler Weber · Estudante no IFFar</text>
+  </g>
+</svg>
