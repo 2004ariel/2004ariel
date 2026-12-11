@@ -15,7 +15,7 @@
   </defs>
   <rect width="1280" height="300" rx="24" fill="url(#g)"/>
   <rect width="1280" height="300" rx="24" fill="url(#luz)"/>
-  <!-- rede de nós ao fundo (automação / IA) -->
+  <!-- background node network (automation / AI) -->
   <g stroke="#f6a03c" stroke-width="2" opacity="0.30" fill="none">
     <path d="M930 80 1030 140 1140 90 1200 180 1080 230 960 200z M1030 140 1080 230 M1030 140 1200 180"/>
   </g>
@@ -23,15 +23,15 @@
     <circle cx="930" cy="80" r="9"/><circle cx="1030" cy="140" r="12"/><circle cx="1140" cy="90" r="8"/>
     <circle cx="1200" cy="180" r="10"/><circle cx="1080" cy="230" r="9"/><circle cx="960" cy="200" r="7"/>
   </g>
-  <!-- monograma -->
+  <!-- monogram -->
   <g transform="translate(96 86)">
     <rect width="128" height="128" rx="34" fill="url(#mono)"/>
     <text x="64" y="84" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff" letter-spacing="-2">AD</text>
   </g>
   <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" fill="#ffffff">
-    <text x="262" y="106" font-size="22" font-weight="600" letter-spacing="4" fill="#f6a03c">OLÁ, EU SOU</text>
+    <text x="262" y="106" font-size="22" font-weight="600" letter-spacing="4" fill="#f6a03c">HI, I'M</text>
     <text x="258" y="172" font-size="72" font-weight="800" letter-spacing="-2">Ariel Dornelles</text>
-    <text x="262" y="214" font-size="24" opacity="0.92">Assistente de IA e Automação · Kepler Weber</text>
-    <text x="262" y="248" font-size="20" fill="#f6c08a">Sistemas para Internet · IFFar</text>
+    <text x="262" y="214" font-size="24" opacity="0.92">AI &amp; Automation Assistant · Kepler Weber</text>
+    <text x="262" y="248" font-size="20" fill="#f6c08a">Internet Systems · IFFar</text>
   </g>
 </svg>
